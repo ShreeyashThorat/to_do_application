@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">741355618996-babd4ieju5tm3cm683tpgne6uejf6f10.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">741355618996</string>
+    <string name="google_api_key" translatable="false">AIzaSyCNxJ_cS_v6VJhlFUgo3Mu9MnA8CLYioxM</string>
+    <string name="google_app_id" translatable="false">1:741355618996:android:24f4e82f9f7e403a860de1</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCNxJ_cS_v6VJhlFUgo3Mu9MnA8CLYioxM</string>
+    <string name="google_storage_bucket" translatable="false">todo-ea821.firebasestorage.app</string>
+    <string name="project_id" translatable="false">todo-ea821</string>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>

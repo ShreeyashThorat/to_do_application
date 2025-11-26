@@ -1,0 +1,4 @@
+#Wed Nov 26 11:02:24 IST 2025
+base.0=/home/shreeyash/Documents/Github/to_do_application/build/app/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
